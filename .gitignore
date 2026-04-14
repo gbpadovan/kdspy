@@ -1,0 +1,44 @@
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Project directories
+/classes_/
+/data/
+/drivers/
+/info/
+/logs/
+/tables/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+*.egg-info/
+dist/
+build/
+*.egg
+.Python
+env/
+venv/
+ENV/
+
+# Logs
+*.log
+
+# Downloads
+*.crx
+
+# csv
+*.csv
